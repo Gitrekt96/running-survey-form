@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Running Event Survey Form</title>
+  </head>
+
+  <body>
+    <header>
+      <h1 id="title">Running Event Survey Form</h1>
+      <p id="description">Thank you for taking the time to help us improve the event</p>
+    </header>
+    <main>
+      <form id="survey-form">
+        <div>
+          <label for="name" id="name-label">Name</label>
+          <input id="name" type="text" name="name" required placeholder="e.g. John Doe" />
+
+          <label for="email" id="email-label">Email</label>
+          <input id="email" type="email" name="email" required placeholder="e.g. johndoe@email.com" />
+        </div>
+
+        <div>
+          <label for="number" id="number-label">Age</label>
+          <input id="number" name="age" type="number" min="18" max="99" placeholder="e.g. 18" />
+        </div>
+
+        <div>
+          <label for="dropdown">What category you participate in?</label>
+          <select id="dropdown" name="category" required>
+            <option disabled selected value>Select your category</option>
+            <option value="5k">5K Run</option>
+            <option value="10k">10K Run</option>
+            <option value="half-marathon">Half Marathon</option>
+            <option value="full-marathon">Full Marathon</option>
+          </select>
+        </div>
+
+        <div>
+          <p>Will you recommend this event to your friend?</p>
+          <label><input type="radio" name="recommendation" value="definitely" checked />Definitely</label>
+          <label><input type="radio" name="recommendation" value="no" />No</label>
+          <label><input type="radio" name="recommendation" value="maybe" />Maybe</label>
+        </div>
+
+        <div>
+          <p>What is your most favourite thing in this event?</p>
+          <select id="favourite-part" name="favourite-part" required>
+            <option disabled selected value>Select an option</option>
+            <option value="route">Routes</option>
+            <option value="crowd">Crowd</option>
+            <option value="scenery">Scenery</option>
+            <option value="food">Food</option>
+          </select>
+        </div>
+
+        <div>
+          <p>What would you like to see improved in the future (Check all that apply)</p>
+          <label><input type="checkbox" name="improvement" value="timing" />Timing</label>
+          <label><input type="checkbox" name="improvement" value="route" />Route</label>
+          <label><input type="checkbox" name="improvement" value="water station" />Water station</label>
+          <label><input type="checkbox" name="improvement" value="itinerary" />Itinerary</label>
+          <label><input type="checkbox" name="improvement" value="merch" />Merch</label>
+        </div>
+
+        <div>
+          <p>Others Suggestion?</p>
+          <textarea
+            id="comments"
+            name="comments"
+            rows="5"
+            cols="30"
+            placeholder="Let us know your thoughts..."
+          ></textarea>
+        </div>
+
+        <button id="submit">Submit</button>
+      </form>
+    </main>
+  </body>
+</html>
